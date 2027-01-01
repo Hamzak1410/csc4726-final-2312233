@@ -1,0 +1,5 @@
+ls: cannot open directory '/srv/sales233': Permission denied
+total 12
+drwxrws--- 2 root   sales233 4096 Jan  1 10:46 .
+drwxr-xr-x 5 root   root     4096 Dec 31 19:05 ..
+-rw-rw---- 1 ali233 sales233   33 Jan  1 10:49 target.txt
